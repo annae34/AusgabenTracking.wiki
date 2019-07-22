@@ -1,1 +1,1 @@
-inhalt folgt
+[[Images/mockUp_Startscene]]
