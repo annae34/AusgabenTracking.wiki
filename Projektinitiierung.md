@@ -1,1 +1,1 @@
-inhalt folgt
+[[images/mockUp_Startscene.jpg]]
