@@ -1,5 +1,5 @@
 Welcome to the AusgabenTracking wiki!
 
-Bei diesem repo handelt es sich um eine begleitende Implementeirung zu einem Uni Projekt. Im Fokus steht die Microservice Architektur und entsprechende Dokumenation. 
+Bei diesem repo handelt es sich um eine begleitende Implementierung zu einem Uni Projekt. Im Fokus steht die Microservice Architektur und entsprechende Dokumentation. 
 
-Mit Hilfe von Swagger.io wurde as Design first Prinzip verfolgt. 
+Mit Hilfe von Swagger.io wurde das Design first Prinzip verfolgt. 
