@@ -1,1 +1,1 @@
-[[images/mockUp_Startscene]]
+[[images/mockUp_Startscene.jpg]]
