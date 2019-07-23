@@ -28,7 +28,7 @@ Die Einkaufsliste wird separat Implementiert und stelllt einen eigenen Kontext d
 
 ***
 
-Auch das Reporting wird sepparat implementiert und stellt einen eigenen Kontext dar. Die benötigten Informationen können über die API eingeholt werden. Bisher ist angedacht das Reporting als Web-Applikation zu implementieren.
+Auch das Reporting wird separat implementiert und stellt einen eigenen Kontext dar. Die benötigten Informationen können über die API eingeholt werden. Bisher ist angedacht das Reporting als Web-Applikation zu implementieren.
 
 Das Mockup der Startscene der Reporting-App sieht wie folgt aus:
 [[images/mockUp_ReportingStartscene]]
