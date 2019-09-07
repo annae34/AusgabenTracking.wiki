@@ -16,7 +16,7 @@ Die Übersicht der Ausgaben wird farblich nach den Kategroien unterschieden:
 [[images/mockUp_AnsichtAusgaben.jpg]]
 
 Die einzelnen Images können wie folgt beschrieben werden:
-* [[images/edit.jpg]] Ermöglicht das editieren bereits eingegebener Daten: Betrag, Datum
+* [[images/edit.png]] Ermöglicht das editieren bereits eingegebener Daten: Betrag, Datum
 * [[images/food]]Label: Lebensmittel. Auswahl durch Touch – wird hervorgehoben indem es Größer wird.  Betrag-Bar nimmt die entsprechende Farbe an. Durch Add wird die Eingabe bestätigt im unteren teil des Displays hinzugefügt
 * [[images/freetime]] Label: Freizeit. Auswahl durch Touch – wird hervorgehoben indem es Größer wird.  Betrag-Bar nimmt die entsprechende Farbe an. Durch Add wird die Eingabe bestätigt im unteren teil des Displays hinzugefügt
 * [[images/transport]]Label: Tanken. Verhalten analog zu den anderen Labels
