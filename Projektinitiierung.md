@@ -19,7 +19,7 @@ Die einzelnen Images können wie folgt beschrieben werden:
 * [[images/edit.png]] Ermöglicht das editieren bereits eingegebener Daten: Betrag, Datum
 * [[images/food.png]]Label: Lebensmittel. Auswahl durch Touch – wird hervorgehoben indem es Größer wird.  Betrag-Bar nimmt die entsprechende Farbe an. Durch Add wird die Eingabe bestätigt im unteren teil des Displays hinzugefügt
 * [[images/freetime.jpg]] Label: Freizeit. Auswahl durch Touch – wird hervorgehoben indem es Größer wird.  Betrag-Bar nimmt die entsprechende Farbe an. Durch Add wird die Eingabe bestätigt im unteren teil des Displays hinzugefügt
-* [[images/transport]]Label: Tanken. Verhalten analog zu den anderen Labels
+* [[images/Transport.png]]Label: Tanken. Verhalten analog zu den anderen Labels
 * [[images/miscellaneous.png]] Label: Sonstige Ausgaben. Verhalten analog zu den anderen Labels
 
 ***
