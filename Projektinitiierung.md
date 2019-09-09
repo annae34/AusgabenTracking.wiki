@@ -17,8 +17,8 @@ Die Übersicht der Ausgaben wird farblich nach den Kategroien unterschieden:
 
 Die einzelnen Images können wie folgt beschrieben werden:
 * [[images/edit.png]] Ermöglicht das editieren bereits eingegebener Daten: Betrag, Datum
-* [[images/food]]Label: Lebensmittel. Auswahl durch Touch – wird hervorgehoben indem es Größer wird.  Betrag-Bar nimmt die entsprechende Farbe an. Durch Add wird die Eingabe bestätigt im unteren teil des Displays hinzugefügt
-* [[images/freetime]] Label: Freizeit. Auswahl durch Touch – wird hervorgehoben indem es Größer wird.  Betrag-Bar nimmt die entsprechende Farbe an. Durch Add wird die Eingabe bestätigt im unteren teil des Displays hinzugefügt
+* [[images/Food.png]]Label: Lebensmittel. Auswahl durch Touch – wird hervorgehoben indem es Größer wird.  Betrag-Bar nimmt die entsprechende Farbe an. Durch Add wird die Eingabe bestätigt im unteren teil des Displays hinzugefügt
+* [[images/freetime.jpg]] Label: Freizeit. Auswahl durch Touch – wird hervorgehoben indem es Größer wird.  Betrag-Bar nimmt die entsprechende Farbe an. Durch Add wird die Eingabe bestätigt im unteren teil des Displays hinzugefügt
 * [[images/transport]]Label: Tanken. Verhalten analog zu den anderen Labels
 * [[images/miscellaneous]] Label: Sonstige Ausgaben. Verhalten analog zu den anderen Labels
 
@@ -31,10 +31,10 @@ Die Einkaufsliste wird separat Implementiert und stelllt einen eigenen Kontext d
 Auch das Reporting wird separat implementiert und stellt einen eigenen Kontext dar. Die benötigten Informationen können über die API eingeholt werden. Bisher ist angedacht das Reporting als Web-Applikation zu implementieren.
 
 Das Mockup der Startscene der Reporting-App sieht wie folgt aus:
-[[images/mockUp_ReportingStartscene]]
+[[images/mockUp_ReportingStartscene.jpg]]
 
 Die Auswahl der einzelnen Kategorien könnte wie folgt dargestellt werden:
-[[images/mockUp_ReportingCategory]]
+[[images/mockUp_ReportingCategory.jpg]]
 
 
 
