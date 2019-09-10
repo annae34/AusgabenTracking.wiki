@@ -1,0 +1,2 @@
+* Hinzufügen von Images zum Wiki: Lokales Repo für das Wiki erstellen, Images hinterlegen, pushen und link setzen
+* cURL (ausgeschrieben Client for URLs oder Curl URL Request Library ist eine Programmbibliothek und ein Kommandozeilen-Programm zum Übertragen von Dateien in Rechnernetzen.
