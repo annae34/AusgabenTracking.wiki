@@ -1,6 +1,6 @@
 Willkommen bei AusgabenTracking - wiki!
 
-Bei diesem Repo handelt es sich um eine begleitende Implementierung zu einem Uni Projekt mit der Überschrift: **``Agilität, Scrum, Microservices und Swagger - eine Symbiose``**
+Bei diesem Repo handelt es sich um eine begleitende Implementierung zu einem Uni Projekt zum Thema: **``Agilität, Scrum, Microservices und Swagger - eine Symbiose``**
 
 Im Fokus steht die Microservice Architektur und welche Auswirkung das Zusammenspiel auf die Einarbeitung in Projekte hat. 
 
