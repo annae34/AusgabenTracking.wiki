@@ -1,0 +1,1 @@
+Hinzufügen von Images zum Wiki: Lokales Repo für das Wiki erstellen, Images hinterlegen, pushen und link setzen
